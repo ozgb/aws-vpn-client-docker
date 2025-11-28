@@ -1,5 +1,7 @@
 # aws-vpn-client-docker
 
+**NOTE:** To setup DNS for use via StrongDM, start the VPN using `./start_vpn.sh`
+
 > [!IMPORTANT]
 > This repository is largely simply packaging other authors' work!
 > 

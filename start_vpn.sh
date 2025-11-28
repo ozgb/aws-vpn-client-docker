@@ -12,7 +12,7 @@ trap cleanup EXIT INT TERM
 
 # Start VPN
 cd ~/source/repos/aws-vpn-client-docker
-docker compose up &
+docker compose up --build &
 VPN_PID=$!
 
 docker logs vpn
