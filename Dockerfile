@@ -1,6 +1,6 @@
 FROM alpine:3.20.3 AS ovpn-builder
 
-ARG OPENVPN_VERSION="2.6.16"
+ARG OPENVPN_VERSION="2.6.12"
 
 WORKDIR /opt/openvpn
 
